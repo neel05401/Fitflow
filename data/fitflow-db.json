@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "settings": {
+    "gymName": "FitFlow Athletic Club",
+    "currencySymbol": "₹",
+    "maxCapacityPerHour": 35,
+    "staticFallbackQrCode": "FITFLOW-MAIN-FLOOR",
+    "adminPermissions": {
+      "canViewFinancialAnalytics": true,
+      "canManageExpenses": true,
+      "canExportReports": true,
+      "canEditExpiryDates": true,
+      "canManageHolidaysAndAnnouncements": true
+    },
+    "plans": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "months": 1,
+        "price": 1500,
+        "description": "1 month full floor & locker access"
+      },
+      {
+        "id": "quarterly",
+        "label": "Quarterly",
+        "months": 3,
+        "price": 4000,
+        "description": "3 months access + split assessment"
+      },
+      {
+        "id": "half_yearly",
+        "label": "Half-yearly",
+        "months": 6,
+        "price": 7500,
+        "description": "6 months access + priority booking"
+      },
+      {
+        "id": "yearly",
+        "label": "Yearly",
+        "months": 12,
+        "price": 13500,
+        "description": "12 months access + body composition tracking"
+      }
+    ]
+  },
+  "staff": [
+    {
+      "id": "STF-OWNER",
+      "name": "Arjun Malhotra",
+      "phone": "9000000001",
+      "email": "arjun@fitflow.club",
+      "role": "owner",
+      "passwordHash": "c3c5e4530f2d1d310274f220102ca9bd:9e79e73ae9c0e598f96afb20a173349bf9692282d13db0bd20972d6394df5358d8ca4db581d40ccb6ba2de9f30133e47f45b328e7cd4e70c377259b7a56d52ad",
+      "active": true,
+      "createdAt": "2026-09-29T08:00:00Z"
+    },
+    {
+      "id": "STF-ADMIN",
+      "name": "Priya Nair",
+      "phone": "9000000002",
+      "email": "priya@fitflow.club",
+      "role": "admin",
+      "passwordHash": "d119b5a0790d540c1f548d092476064e:c11b0ef9d81a86745d61566867410f6adf219854e1b89ae5b0bab567232a1b385df8f0435d3018a99305411509c1ec58728389fe4da01311d1e9bcb0c026a408",
+      "active": true,
+      "createdAt": "2026-09-29T08:00:00Z"
+    }
+  ],
+  "members": [
+    {
+      "id": "FF-1001",
+      "fullName": "Aarav Mehta",
+      "phone": "9000000003",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1996-04-18",
+      "gender": "male",
+      "emergencyContact": "9820112233",
+      "heightCm": 176,
+      "weightKg": 74.5,
+      "fitnessGoal": "Lean muscle gain & 5x/week consistency",
+      "profileCompleted": true,
+      "registrationDate": "2026-10-13",
+      "currentPlan": "quarterly",
+      "currentExpiryDate": "2027-01-13",
+      "status": "active",
+      "pendingFees": 0,
+      "advanceCredit": 0,
+      "referralCode": "AARAV1001",
+      "assignedTrainer": "Coach Vikram",
+      "selectedSplit": "ppl",
+      "createdAt": "2026-10-13T08:30:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1002",
+      "fullName": "Riya Deshmukh",
+      "phone": "9000000004",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1998-09-22",
+      "gender": "female",
+      "heightCm": 164,
+      "weightKg": 58.2,
+      "fitnessGoal": "Strength & athletic conditioning",
+      "profileCompleted": true,
+      "registrationDate": "2026-10-29",
+      "currentPlan": "half_yearly",
+      "currentExpiryDate": "2027-04-29",
+      "status": "active",
+      "pendingFees": 0,
+      "advanceCredit": 500,
+      "referredByMemberId": "FF-1001",
+      "referralCode": "RIYA1002",
+      "assignedTrainer": "Coach Ananya",
+      "selectedSplit": "split_1",
+      "createdAt": "2026-10-29T09:15:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1003",
+      "fullName": "Kabir Nair",
+      "phone": "9000000005",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1993-12-03",
+      "gender": "male",
+      "heightCm": 181,
+      "weightKg": 84,
+      "fitnessGoal": "Fat loss & core endurance",
+      "profileCompleted": true,
+      "registrationDate": "2026-11-12",
+      "currentPlan": "monthly",
+      "currentExpiryDate": "2026-12-04",
+      "status": "active",
+      "pendingFees": 500,
+      "advanceCredit": 0,
+      "referralCode": "KABIR1003",
+      "assignedTrainer": "Coach Vikram",
+      "selectedSplit": "bro_split",
+      "createdAt": "2026-11-12T10:00:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1004",
+      "fullName": "Siddharth Rao",
+      "phone": "9000000006",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1991-07-11",
+      "gender": "male",
+      "heightCm": 174,
+      "weightKg": 79,
+      "fitnessGoal": "Upper body strength",
+      "profileCompleted": true,
+      "registrationDate": "2026-09-29",
+      "currentPlan": "monthly",
+      "currentExpiryDate": "2026-11-27",
+      "status": "expired",
+      "pendingFees": 0,
+      "advanceCredit": 0,
+      "referralCode": "SID1004",
+      "selectedSplit": "bro_split",
+      "createdAt": "2026-09-29T11:00:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1005",
+      "fullName": "Meera Kapoor",
+      "phone": "9000000007",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1999-02-14",
+      "gender": "female",
+      "heightCm": 168,
+      "weightKg": 61.5,
+      "fitnessGoal": "Mobility & strength recovery",
+      "profileCompleted": true,
+      "registrationDate": "2026-10-23",
+      "currentPlan": "yearly",
+      "currentExpiryDate": "2027-10-23",
+      "status": "frozen",
+      "pendingFees": 0,
+      "advanceCredit": 0,
+      "referredByMemberId": "FF-1002",
+      "referralCode": "MEERA1005",
+      "assignedTrainer": "Coach Ananya",
+      "selectedSplit": "split_1",
+      "createdAt": "2026-10-23T17:00:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1006",
+      "fullName": "Vikramjit Singh",
+      "phone": "9000000008",
+      "passwordHash": "809f0fb9ecd7d46fec08090d074ecf38:fd61db58955b077b9c3cf585ce54fa6d5b2484592369a753d0070f3083e8405f902fe5bf55da660b95fb1fc34395c4940830e36362a4bab062d7ef96fe657d9c",
+      "dateOfBirth": "1994-11-28",
+      "gender": "male",
+      "heightCm": 179,
+      "weightKg": 82.3,
+      "fitnessGoal": "Powerlifting total progression",
+      "profileCompleted": true,
+      "registrationDate": "2026-11-18",
+      "currentPlan": "quarterly",
+      "currentExpiryDate": "2027-02-18",
+      "status": "active",
+      "pendingFees": 0,
+      "advanceCredit": 0,
+      "referralCode": "VIKRAM1006",
+      "assignedTrainer": "Coach Vikram",
+      "selectedSplit": "ppl",
+      "createdAt": "2026-11-18T06:45:00Z",
+      "updatedAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "FF-1007",
+      "fullName": "Ananya Verma",
+      "phone": "9000000009",
+      "passwordHash": "dc98583d70ef737d3979c4818cff189b:5c9ab95772e24309b9c1608ced8163a18277c1cbe349d3d0f75a991102b311a0822eac90c4ed4aba33babab443805cb8ca045b46122faffb93bbfc036b15fb2d",
+      "dateOfBirth": "2000-06-05",
+      "gender": "female",
+      "fitnessGoal": "",
+      "profileCompleted": true,
+      "mustChangePassword": false,
+      "registrationDate": "2026-11-25",
+      "currentPlan": "monthly",
+      "currentExpiryDate": "2026-12-25",
+      "status": "active",
+      "pendingFees": 0,
+      "advanceCredit": 0,
+      "referredByMemberId": "FF-1001",
+      "referralCode": "ANANYA1007",
+      "selectedSplit": "split_1",
+      "createdAt": "2026-11-25T09:00:00Z",
+      "updatedAt": "2026-11-30T17:41:54.357Z",
+      "emergencyContact": "",
+      "address": "",
+      "heightCm": 165,
+      "weightKg": 56
+    }
+  ],
+  "membershipHistory": [
+    {
+      "id": "MR-101",
+      "memberId": "FF-1001",
+      "plan": "monthly",
+      "planName": "Monthly",
+      "startDate": "2026-09-13",
+      "expiryDate": "2026-10-13",
+      "planFee": 1500,
+      "paidAmount": 1500,
+      "pendingAmount": 0,
+      "status": "expired",
+      "createdAt": "2026-09-13T08:30:00Z",
+      "createdBy": "STF-OWNER",
+      "notes": "Initial month prior to quarterly renewal"
+    },
+    {
+      "id": "MR-102",
+      "memberId": "FF-1001",
+      "plan": "quarterly",
+      "planName": "Quarterly",
+      "startDate": "2026-10-13",
+      "expiryDate": "2027-01-13",
+      "planFee": 4000,
+      "paidAmount": 4000,
+      "pendingAmount": 0,
+      "status": "active",
+      "createdAt": "2026-10-13T08:30:00Z",
+      "createdBy": "STF-OWNER",
+      "notes": "Renewed to Quarterly"
+    },
+    {
+      "id": "MR-103",
+      "memberId": "FF-1002",
+      "plan": "half_yearly",
+      "planName": "Half-yearly",
+      "startDate": "2026-10-29",
+      "expiryDate": "2027-04-29",
+      "planFee": 7500,
+      "paidAmount": 7500,
+      "pendingAmount": 0,
+      "status": "active",
+      "createdAt": "2026-10-29T09:15:00Z",
+      "createdBy": "STF-ADMIN"
+    },
+    {
+      "id": "MR-104",
+      "memberId": "FF-1003",
+      "plan": "monthly",
+      "planName": "Monthly",
+      "startDate": "2026-11-12",
+      "expiryDate": "2026-12-04",
+      "planFee": 1500,
+      "paidAmount": 1000,
+      "pendingAmount": 500,
+      "status": "active",
+      "createdAt": "2026-11-12T10:00:00Z",
+      "createdBy": "STF-ADMIN",
+      "notes": "Partial payment collected at desk"
+    },
+    {
+      "id": "MR-105",
+      "memberId": "FF-1004",
+      "plan": "monthly",
+      "planName": "Monthly",
+      "startDate": "2026-09-29",
+      "expiryDate": "2026-11-27",
+      "planFee": 1500,
+      "paidAmount": 1500,
+      "pendingAmount": 0,
+      "status": "expired",
+      "createdAt": "2026-09-29T11:00:00Z",
+      "createdBy": "STF-OWNER"
+    },
+    {
+      "id": "MR-106",
+      "memberId": "FF-1005",
+      "plan": "yearly",
+      "planName": "Yearly",
+      "startDate": "2026-10-23",
+      "expiryDate": "2027-10-23",
+      "planFee": 13500,
+      "paidAmount": 13500,
+      "pendingAmount": 0,
+      "status": "frozen",
+      "frozenAt": "2026-11-24",
+      "createdAt": "2026-10-23T17:00:00Z",
+      "createdBy": "STF-OWNER"
+    },
+    {
+      "id": "MR-107",
+      "memberId": "FF-1006",
+      "plan": "quarterly",
+      "planName": "Quarterly",
+      "startDate": "2026-11-18",
+      "expiryDate": "2027-02-18",
+      "planFee": 4000,
+      "paidAmount": 4000,
+      "pendingAmount": 0,
+      "status": "active",
+      "createdAt": "2026-11-18T06:45:00Z",
+      "createdBy": "STF-ADMIN"
+    },
+    {
+      "id": "MR-108",
+      "memberId": "FF-1007",
+      "plan": "monthly",
+      "planName": "Monthly",
+      "startDate": "2026-11-25",
+      "expiryDate": "2026-12-25",
+      "planFee": 1500,
+      "paidAmount": 1500,
+      "pendingAmount": 0,
+      "status": "active",
+      "createdAt": "2026-11-25T09:00:00Z",
+      "createdBy": "STF-ADMIN"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ATT-1",
+      "memberId": "FF-1003",
+      "date": "2026-11-13",
+      "checkInTime": "2026-11-13T08:40:00Z",
+      "hourOfDay": 8,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-2",
+      "memberId": "FF-1003",
+      "date": "2026-11-14",
+      "checkInTime": "2026-11-14T08:40:00Z",
+      "hourOfDay": 8,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-3",
+      "memberId": "FF-1001",
+      "date": "2026-11-16",
+      "checkInTime": "2026-11-16T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-4",
+      "memberId": "FF-1003",
+      "date": "2026-11-16",
+      "checkInTime": "2026-11-16T08:40:00Z",
+      "hourOfDay": 8,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-5",
+      "memberId": "FF-1001",
+      "date": "2026-11-17",
+      "checkInTime": "2026-11-17T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-6",
+      "memberId": "FF-1003",
+      "date": "2026-11-17",
+      "checkInTime": "2026-11-17T08:40:00Z",
+      "hourOfDay": 8,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-7",
+      "memberId": "FF-1001",
+      "date": "2026-11-18",
+      "checkInTime": "2026-11-18T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-8",
+      "memberId": "FF-1003",
+      "date": "2026-11-18",
+      "checkInTime": "2026-11-18T08:40:00Z",
+      "hourOfDay": 8,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-9",
+      "memberId": "FF-1001",
+      "date": "2026-11-19",
+      "checkInTime": "2026-11-19T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-10",
+      "memberId": "FF-1006",
+      "date": "2026-11-19",
+      "checkInTime": "2026-11-19T06:30:00Z",
+      "hourOfDay": 6,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-11",
+      "memberId": "FF-1001",
+      "date": "2026-11-20",
+      "checkInTime": "2026-11-20T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-12",
+      "memberId": "FF-1002",
+      "date": "2026-11-20",
+      "checkInTime": "2026-11-20T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-13",
+      "memberId": "FF-1001",
+      "date": "2026-11-21",
+      "checkInTime": "2026-11-21T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-14",
+      "memberId": "FF-1002",
+      "date": "2026-11-21",
+      "checkInTime": "2026-11-21T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-15",
+      "memberId": "FF-1006",
+      "date": "2026-11-21",
+      "checkInTime": "2026-11-21T06:30:00Z",
+      "hourOfDay": 6,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-16",
+      "memberId": "FF-1001",
+      "date": "2026-11-23",
+      "checkInTime": "2026-11-23T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-17",
+      "memberId": "FF-1002",
+      "date": "2026-11-23",
+      "checkInTime": "2026-11-23T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-18",
+      "memberId": "FF-1006",
+      "date": "2026-11-23",
+      "checkInTime": "2026-11-23T06:30:00Z",
+      "hourOfDay": 6,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-19",
+      "memberId": "FF-1001",
+      "date": "2026-11-24",
+      "checkInTime": "2026-11-24T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-20",
+      "memberId": "FF-1002",
+      "date": "2026-11-24",
+      "checkInTime": "2026-11-24T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-21",
+      "memberId": "FF-1001",
+      "date": "2026-11-25",
+      "checkInTime": "2026-11-25T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-22",
+      "memberId": "FF-1002",
+      "date": "2026-11-25",
+      "checkInTime": "2026-11-25T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-23",
+      "memberId": "FF-1006",
+      "date": "2026-11-25",
+      "checkInTime": "2026-11-25T06:30:00Z",
+      "hourOfDay": 6,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-24",
+      "memberId": "FF-1001",
+      "date": "2026-11-27",
+      "checkInTime": "2026-11-27T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-25",
+      "memberId": "FF-1002",
+      "date": "2026-11-27",
+      "checkInTime": "2026-11-27T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-26",
+      "memberId": "FF-1006",
+      "date": "2026-11-27",
+      "checkInTime": "2026-11-27T06:30:00Z",
+      "hourOfDay": 6,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-27",
+      "memberId": "FF-1001",
+      "date": "2026-11-28",
+      "checkInTime": "2026-11-28T07:15:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-28",
+      "memberId": "FF-1002",
+      "date": "2026-11-28",
+      "checkInTime": "2026-11-28T18:20:00Z",
+      "hourOfDay": 18,
+      "method": "qr",
+      "verified": true
+    },
+    {
+      "id": "ATT-29",
+      "memberId": "FF-1002",
+      "date": "2026-11-30",
+      "checkInTime": "2026-11-30T07:10:00Z",
+      "hourOfDay": 7,
+      "method": "qr",
+      "verified": true
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-1001",
+      "receiptNumber": "FF-REC-1001",
+      "memberId": "FF-1001",
+      "memberName": "Aarav Mehta",
+      "membershipRecordId": "MR-102",
+      "amount": 4000,
+      "date": "2026-10-13",
+      "method": "upi",
+      "kind": "full",
+      "notes": "Quarterly renewal via UPI",
+      "createdAt": "2026-10-13T08:30:00Z",
+      "createdBy": "STF-OWNER",
+      "createdByName": "Arjun Malhotra (Owner)"
+    },
+    {
+      "id": "PAY-1002",
+      "receiptNumber": "FF-REC-1002",
+      "memberId": "FF-1002",
+      "memberName": "Riya Deshmukh",
+      "membershipRecordId": "MR-103",
+      "amount": 8000,
+      "date": "2026-10-29",
+      "method": "bank_transfer",
+      "kind": "advance",
+      "notes": "Half-yearly + ₹500 locker/PT advance",
+      "createdAt": "2026-10-29T09:15:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair (Staff)"
+    },
+    {
+      "id": "PAY-1003",
+      "receiptNumber": "FF-REC-1003",
+      "memberId": "FF-1003",
+      "memberName": "Kabir Nair",
+      "membershipRecordId": "MR-104",
+      "amount": 1000,
+      "date": "2026-11-12",
+      "method": "cash",
+      "kind": "partial",
+      "notes": "₹500 pending due at next visit",
+      "createdAt": "2026-11-12T10:00:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair (Staff)"
+    },
+    {
+      "id": "PAY-1004",
+      "receiptNumber": "FF-REC-1004",
+      "memberId": "FF-1005",
+      "memberName": "Meera Kapoor",
+      "membershipRecordId": "MR-106",
+      "amount": 13500,
+      "date": "2026-10-23",
+      "method": "upi",
+      "kind": "full",
+      "createdAt": "2026-10-23T17:00:00Z",
+      "createdBy": "STF-OWNER",
+      "createdByName": "Arjun Malhotra (Owner)"
+    },
+    {
+      "id": "PAY-1005",
+      "receiptNumber": "FF-REC-1005",
+      "memberId": "FF-1006",
+      "memberName": "Vikramjit Singh",
+      "membershipRecordId": "MR-107",
+      "amount": 4000,
+      "date": "2026-11-18",
+      "method": "upi",
+      "kind": "full",
+      "createdAt": "2026-11-18T06:45:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair (Staff)"
+    },
+    {
+      "id": "PAY-1006",
+      "receiptNumber": "FF-REC-1006",
+      "memberId": "FF-1007",
+      "memberName": "Ananya Verma",
+      "membershipRecordId": "MR-108",
+      "amount": 1500,
+      "date": "2026-11-25",
+      "method": "cash",
+      "kind": "full",
+      "createdAt": "2026-11-25T09:00:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair (Staff)"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "EXP-201",
+      "category": "rent",
+      "title": "Studio Floor Monthly Lease",
+      "amount": 12000,
+      "date": "2026-11-15",
+      "method": "bank_transfer",
+      "notes": "Monthly lease transfer",
+      "createdAt": "2026-11-15T10:00:00Z",
+      "createdBy": "STF-OWNER",
+      "createdByName": "Arjun Malhotra"
+    },
+    {
+      "id": "EXP-202",
+      "category": "electricity",
+      "title": "Commercial Power & HVAC Bill",
+      "amount": 3400,
+      "date": "2026-11-22",
+      "method": "upi",
+      "createdAt": "2026-11-22T14:20:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair"
+    },
+    {
+      "id": "EXP-203",
+      "category": "equipment",
+      "title": "Cable Pulley Replacement & Chalk",
+      "amount": 1850,
+      "date": "2026-11-27",
+      "method": "cash",
+      "createdAt": "2026-11-27T11:45:00Z",
+      "createdBy": "STF-ADMIN",
+      "createdByName": "Priya Nair"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "HOL-PUB-1",
+      "date": "2026-01-26",
+      "title": "Republic Day",
+      "reason": "National Public Holiday — gym closed, member streaks protected",
+      "kind": "public",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-FES-1",
+      "date": "2026-03-04",
+      "title": "Holi Festival Holiday",
+      "reason": "Festival closure — enjoy safely, streaks remain protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-FES-2",
+      "date": "2026-03-21",
+      "title": "Eid-ul-Fitr",
+      "reason": "Festival Public Holiday — gym closed, streaks protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-PUB-2",
+      "date": "2026-04-03",
+      "title": "Good Friday",
+      "reason": "Public Holiday — gym closed, streaks protected",
+      "kind": "public",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-PUB-3",
+      "date": "2026-08-15",
+      "title": "Independence Day",
+      "reason": "National Public Holiday — gym closed, streaks protected",
+      "kind": "public",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-FES-3",
+      "date": "2026-09-14",
+      "title": "Ganesh Chaturthi",
+      "reason": "Festival Holiday — gym closed, streaks protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-PUB-4",
+      "date": "2026-10-02",
+      "title": "Gandhi Jayanti",
+      "reason": "National Public Holiday — gym closed, streaks protected",
+      "kind": "public",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-FES-4",
+      "date": "2026-10-20",
+      "title": "Dussehra (Vijayadashami)",
+      "reason": "Festival Public Holiday — gym closed, streaks protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-FES-5",
+      "date": "2026-11-08",
+      "title": "Diwali Festival Holiday",
+      "reason": "Festival closure — gym closed, member streaks protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-1",
+      "date": "2026-11-26",
+      "title": "Floor Deep Maintenance Day",
+      "reason": "Annual rack servicing & rubber flooring deep clean (streak protected)",
+      "kind": "gym",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-20T09:00:00Z"
+    },
+    {
+      "id": "HOL-2",
+      "date": "2026-12-06",
+      "title": "Founder’s Civic Holiday",
+      "reason": "Gym closed for public holiday — member streaks will not break",
+      "kind": "public",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "HOL-PUB-5",
+      "date": "2026-12-25",
+      "title": "Christmas Day",
+      "reason": "Public & Festival Holiday — gym closed, streaks protected",
+      "kind": "festival",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "HOL-1796060519492",
+      "date": "2026-12-10",
+      "title": "Special Athlete Appreciation Day",
+      "reason": "Official gym holiday (streaks protected)",
+      "kind": "gym",
+      "createdBy": "Priya Nair",
+      "createdAt": "2026-11-30T17:41:59.492Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ANN-HOL-1796060519492",
+      "title": "New Holiday Added: Special Athlete Appreciation Day",
+      "message": "The gym will be closed on 2026-12-10 (Official gym holiday (streaks protected)). Member attendance streaks are automatically protected.",
+      "category": "holiday",
+      "publishDate": "2026-11-30",
+      "createdBy": "Priya Nair",
+      "createdAt": "2026-11-30T17:41:59.492Z"
+    },
+    {
+      "id": "ANN-0",
+      "title": "Operational Contingency: Late Opening Notice",
+      "message": "Due to scheduled electrical transformer inspection, the gym will open 1 hour late (7:00 AM instead of 6:00 AM) tomorrow morning. Evening hours remain unchanged.",
+      "category": "maintenance",
+      "publishDate": "2026-11-30",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-30T08:15:00Z"
+    },
+    {
+      "id": "ANN-1",
+      "title": "Saturday Squat & Deadlift Clinic",
+      "message": "Join Coach Vikram at 8:30 AM this Saturday for barbell mechanics & bracing fundamentals.",
+      "category": "event",
+      "publishDate": "2026-11-30",
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-30T07:30:00Z"
+    },
+    {
+      "id": "ANN-2",
+      "title": "New Holiday Added: Founder’s Civic Holiday",
+      "message": "The gym will be closed on 2026-12-06 for Founder’s Civic Holiday. Your attendance streaks are automatically protected on all official holidays and Sundays.",
+      "category": "holiday",
+      "publishDate": "2026-11-29",
+      "createdBy": "Priya Nair",
+      "createdAt": "2026-11-29T16:00:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TSK-1",
+      "title": "Electricity Bill — November Cycle",
+      "category": "electricity",
+      "dueDate": "2026-12-02",
+      "amount": 3600,
+      "status": "pending",
+      "notes": "Check meter reading before UPI payment",
+      "reminderEnabled": true,
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-27T09:00:00Z"
+    },
+    {
+      "id": "TSK-2",
+      "title": "Treadmill Belt Lubrication (#2 & #4)",
+      "category": "repairs",
+      "dueDate": "2026-11-29",
+      "amount": 650,
+      "status": "in_progress",
+      "notes": "Technician confirmed visit tomorrow morning",
+      "reminderEnabled": true,
+      "createdBy": "Priya Nair",
+      "createdAt": "2026-11-25T12:00:00Z"
+    },
+    {
+      "id": "TSK-3",
+      "title": "Trainer Salary Disbursement",
+      "category": "staff_salaries",
+      "dueDate": "2026-12-04",
+      "amount": 18000,
+      "status": "pending",
+      "reminderEnabled": true,
+      "createdBy": "Arjun Malhotra",
+      "createdAt": "2026-11-30T08:00:00Z"
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "ENQ-1",
+      "fullName": "Rohan Joshi",
+      "phone": "9811223344",
+      "interestPlan": "quarterly",
+      "source": "referral",
+      "referredByMemberId": "FF-1001",
+      "followUpDate": "2026-12-01",
+      "status": "trial",
+      "notes": "Completed 1 trial push workout with Coach Vikram",
+      "createdAt": "2026-11-28T17:30:00Z"
+    },
+    {
+      "id": "ENQ-2",
+      "fullName": "Neha Kulkarni",
+      "phone": "9822334455",
+      "interestPlan": "monthly",
+      "source": "walk_in",
+      "followUpDate": "2026-11-30",
+      "status": "contacted",
+      "notes": "Interested in morning 7 AM slot",
+      "createdAt": "2026-11-26T11:00:00Z"
+    },
+    {
+      "id": "ENQ-3",
+      "fullName": "Vikramjit Singh",
+      "phone": "9000000008",
+      "interestPlan": "quarterly",
+      "source": "google",
+      "followUpDate": "2026-11-18",
+      "status": "converted",
+      "convertedMemberId": "FF-1006",
+      "notes": "Converted to Quarterly plan",
+      "createdAt": "2026-11-16T14:00:00Z"
+    }
+  ],
+  "workoutLogs": [
+    {
+      "id": "WL-1",
+      "memberId": "FF-1001",
+      "date": "2026-11-29",
+      "dayKey": "saturday",
+      "muscleGroup": "Legs",
+      "completed": true,
+      "notes": "Squat felt strong"
+    }
+  ],
+  "bodyMetrics": [
+    {
+      "id": "BM-1",
+      "memberId": "FF-1001",
+      "date": "2026-10-31",
+      "weightKg": 76.4,
+      "heightCm": 176
+    },
+    {
+      "id": "BM-2",
+      "memberId": "FF-1001",
+      "date": "2026-11-15",
+      "weightKg": 75.3,
+      "heightCm": 176
+    },
+    {
+      "id": "BM-3",
+      "memberId": "FF-1001",
+      "date": "2026-11-30",
+      "weightKg": 74.5,
+      "heightCm": 176
+    },
+    {
+      "id": "BM-1796060514357",
+      "memberId": "FF-1007",
+      "date": "2026-11-30",
+      "weightKg": 56,
+      "heightCm": 165
+    }
+  ],
+  "personalRecords": [
+    {
+      "id": "PR-1796060517574",
+      "memberId": "FF-1007",
+      "exerciseName": "Barbell Bench Press",
+      "muscleGroup": "Chest",
+      "weightKg": 50,
+      "reps": 5,
+      "estimated1RM": 58.3,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "PR-1",
+      "memberId": "FF-1001",
+      "exerciseName": "Barbell Squat",
+      "muscleGroup": "Legs",
+      "weightKg": 110,
+      "reps": 5,
+      "estimated1RM": 128.3,
+      "date": "2026-11-20",
+      "notes": "Clean depth, belt on top set"
+    },
+    {
+      "id": "PR-2",
+      "memberId": "FF-1001",
+      "exerciseName": "Barbell Bench Press",
+      "muscleGroup": "Chest",
+      "weightKg": 82.5,
+      "reps": 5,
+      "estimated1RM": 96.3,
+      "date": "2026-11-26",
+      "notes": "Paused last rep"
+    },
+    {
+      "id": "PR-3",
+      "memberId": "FF-1001",
+      "exerciseName": "Conventional Barbell Deadlift",
+      "muscleGroup": "Back",
+      "weightKg": 135,
+      "reps": 3,
+      "estimated1RM": 148.5,
+      "date": "2026-11-28"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "AUD-1796060519492-830",
+      "timestamp": "2026-11-30T17:41:59.492Z",
+      "userId": "STF-ADMIN",
+      "userName": "Priya Nair",
+      "userRole": "admin",
+      "action": "HOLIDAY_ADDED",
+      "entityType": "holiday",
+      "entityId": "HOL-1796060519492",
+      "entityLabel": "Special Athlete Appreciation Day (2026-12-10)",
+      "previousValue": "Open",
+      "newValue": "Closed holiday on 2026-12-10"
+    },
+    {
+      "id": "AUD-1796060514075-764",
+      "timestamp": "2026-11-30T17:41:54.075Z",
+      "userId": "FF-1007",
+      "userName": "Ananya Verma",
+      "userRole": "member",
+      "action": "MEMBER_PASSWORD_CHANGED",
+      "entityType": "member",
+      "entityId": "FF-1007",
+      "entityLabel": "Ananya Verma (FF-1007)",
+      "previousValue": "Temporary/previous password",
+      "newValue": "Personal password set by member"
+    },
+    {
+      "id": "AUD-1",
+      "userId": "STF-OWNER",
+      "userName": "Arjun Malhotra",
+      "userRole": "owner",
+      "action": "MEMBER_RENEWAL",
+      "entityType": "membership",
+      "entityId": "FF-1001",
+      "entityLabel": "Aarav Mehta (FF-1001)",
+      "previousValue": "Monthly",
+      "newValue": "Quarterly (Expiry 2027-01-13)",
+      "timestamp": "2026-10-13T08:30:00Z"
+    }
+  ]
+}

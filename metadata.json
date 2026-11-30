@@ -1,0 +1,6 @@
+{
+  "name": "FitFlow",
+  "description": "Complete gym management, membership tracking, QR attendance, financial analytics, and member fitness portal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
