@@ -1,0 +1,9 @@
+{
+  "appId": "com.fitflow.gym",
+  "appName": "FitFlow",
+  "webDir": "www",
+  "server": {
+    "url": "https://ais-pre-tonfztycj5jsq4bw54bjwo-948935463868.asia-east1.run.app",
+    "cleartext": false
+  }
+}
