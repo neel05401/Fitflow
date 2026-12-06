@@ -24,12 +24,16 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Install Capacitor (wrapper only)
+      - name: Install Capacitor in a separate folder
         run: |
+          mkdir wrapper
+          cp -r capacitor.config.json www wrapper/
+          cd wrapper
           npm init -y >/dev/null
           npm install @capacitor/core @capacitor/cli @capacitor/android
 
       - name: Create Android project
+        working-directory: wrapper
         run: |
           npx cap add android
           # Camera permission for the QR check-in scanner
@@ -37,10 +41,10 @@ jobs:
           npx cap sync android
 
       - name: Build debug APK
-        working-directory: android
+        working-directory: wrapper/android
         run: ./gradlew assembleDebug --no-daemon
 
       - uses: actions/upload-artifact@v4
         with:
           name: FitFlow-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: wrapper/android/app/build/outputs/apk/debug/app-debug.apk
